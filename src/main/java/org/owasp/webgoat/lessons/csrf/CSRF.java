@@ -34,6 +34,10 @@ public class CSRF extends Lesson {
     return Category.A5;
   }
 
+  public Category otherWaytoLikeGetTheNormalCategory() {
+    return Category.A5;
+  }
+
   @Override
   public String getTitle() {
     return "csrf.title";
